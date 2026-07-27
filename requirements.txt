@@ -1,0 +1,17 @@
+# Core RAG framework
+langchain
+langchain-core
+langchain-community
+
+# Document loaders (PDF + DOCX)
+pypdf
+pymupdf
+python-docx
+unstructured
+docx2txt
+
+# Embeddings
+sentence-transformers
+
+# Vector store
+faiss-cpu
